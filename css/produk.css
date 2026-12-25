@@ -1,0 +1,22 @@
+/* Gaya halaman produk statis (produk/*.html).
+   Dipisah dari HTML supaya CSP cukup style-src 'self' tanpa 'unsafe-inline'. */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #FAF7FF; color: #1F2937; }
+header { padding: 18px 20px; background: linear-gradient(135deg, #9F67EC, #43C7B8); color: #fff; }
+header a { color: #fff; text-decoration: none; font-weight: 800; letter-spacing: .04em; }
+main { max-width: 880px; margin: 0 auto; padding: 20px; }
+.product { display: grid; gap: 18px; background: #fff; border: 1px solid #F3E8FF; border-radius: 24px; padding: 18px; }
+@media (min-width: 720px) { .product { grid-template-columns: 300px 1fr; } }
+.product img { width: 100%; border-radius: 18px; object-fit: cover; }
+h1 { font-size: 1.5rem; margin: 0 0 8px; }
+.price { font-size: 1.35rem; font-weight: 900; color: #EA580C; margin: 0 0 10px; }
+.meta { color: #6B7280; font-size: .85rem; margin: 0 0 4px; }
+.cta { display: inline-block; margin-top: 16px; padding: 12px 20px; border-radius: 16px; background: linear-gradient(135deg, #F97316, #F43F5E); color: #fff; font-weight: 800; text-decoration: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; margin-top: 18px; }
+.card { background: #fff; border: 1px solid #F3E8FF; border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit; display: block; }
+.card img, .noimg { width: 100%; height: 150px; object-fit: cover; background: #F5F3FF; }
+.noimg { display: flex; align-items: center; justify-content: center; color: #C4B5FD; font-size: .8rem; }
+.card-body { padding: 10px 12px; }
+.card h2 { font-size: .9rem; margin: 0 0 4px; }
+footer { text-align: center; padding: 24px; color: #9CA3AF; font-size: .8rem; }
