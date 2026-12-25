@@ -1,0 +1,38 @@
+{
+  "name": "piciquw-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website statis PICIQUW. Tailwind CSS di-build ke css/tailwind.css (tidak lagi memakai CDN).",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --minify",
+    "build:deploy": "bun run scripts/build-deploy.js",
+    "build:icons": "bun run scripts/build-icons.js",
+    "stamp": "bun run scripts/stamp-assets.js",
+    "check": "bun run scripts/check.js",
+    "check:secrets": "bun run scripts/check-secrets.js",
+    "watch:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --watch",
+    "backup": "bun run scripts/backup.js",
+    "backup:decrypt": "bun run scripts/decrypt-backup.js",
+    "backup:install": "bun run scripts/backup.js --install-task",
+    "remind": "bun run scripts/remind-orders.js",
+    "summary": "bun run scripts/daily-summary.js",
+    "summary:week": "bun run scripts/weekly-summary.js",
+    "telegram:cloud-setup": "bun run scripts/setup-telegram-cloud.js",
+    "telegram:webhook": "bun run scripts/set-telegram-webhook.js",
+    "sitemap": "bun run scripts/gen-sitemap.js",
+    "pages": "bun run scripts/gen-product-pages.js",
+    "push": "bun run scripts/send-push.js",
+    "push:keys": "bun run scripts/gen-vapid.js",
+    "check:contrast": "bun run scripts/check-contrast.js"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "lucide": "1.81.0",
+    "tailwindcss": "3.4.17"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "web-push": "^4.0.0"
+  }
+}

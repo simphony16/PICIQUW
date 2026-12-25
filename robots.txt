@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Halaman akun tidak perlu masuk mesin pencari. Dashboard admin dilindungi login.
+Disallow: /profil
+
+# Sitemap dibuat oleh scripts/gen-sitemap.js (bun run sitemap).
+Sitemap: https://piciquw-website2-main.vercel.app/sitemap.xml
